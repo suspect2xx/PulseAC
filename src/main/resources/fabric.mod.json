@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pulseac",
+  "version": "${version}",
+  "name": "pulseac",
+  "description": "Lightweight modular server-side AntiCheat for Minecraft 1.21.4 Fabric PvP servers with Wind Charge, Elytra Mace, and MaceBot exemptions.",
+  "authors": [
+    "pulseac Contributors"
+  ],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "dev.pulseac.PulseACMod"
+    ]
+  },
+  "mixins": [
+    "pulseac.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "fabric-api": "*"
+  }
+}
