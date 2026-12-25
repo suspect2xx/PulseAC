@@ -30,7 +30,7 @@ public final class GuardCommands {
                 .requires(source -> source.hasPermissionLevel(2))
                 .executes(ctx -> {
                     boolean on = manager.getConfig().enabled;
-                    ctx.getSource().sendFeedback(() -> Text.literal("§6§lpulseac v1.0.0 §7[" + (on ? "§aВКЛ" : "§cВЫКЛ") + "§7] | Команды: §eon, off, alerts, checks, toggle <check>, status <player>, reset <player>, exempt <player>, reload"), false);
+                    ctx.getSource().sendFeedback(() -> Text.literal("§6§lPulseAC v0.1.0-alpha §7[" + (on ? "§aВКЛ" : "§cВЫКЛ") + "§7] | Команды: §eon, off, alerts, checks, toggle <check>, status <player>, reset <player>, exempt <player>, reload"), false);
                     return 1;
                 })
                 .then(CommandManager.literal("on")

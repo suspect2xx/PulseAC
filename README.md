@@ -29,7 +29,7 @@ Requires **Java 21**.
 ```bash
 gradle build
 ```
-Compiled jar: `build/libs/pulseac-1.0.0.jar`
+Compiled jar: `build/libs/pulseac-0.1.0-alpha.jar`
 
 ## License
 MIT
